@@ -1,0 +1,9 @@
+// 26.1.2	2026-06-08T01:06:45.2899273	RegistryCore Provider for maple_mc_tutorial [, Loot Tables, Advancements, Datapack Registries, Tags (enchantments), Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Model Definitions - maple_mc_tutorial, Lang (Languages: en_us for mod: maple_mc_tutorial), maple_mc_tutorial, Lang (Languages: en_us for mod: maple_mc_tutorial), Lang (Languages: en_ud for mod: maple_mc_tutorial), Lang (Languages: zh_cn for mod: maple_mc_tutorial), Lang (Languages: zh_tw for mod: maple_mc_tutorial), Lang (Languages: ja_jp for mod: maple_mc_tutorial), Lang (Languages: ru_ru for mod: maple_mc_tutorial), Lang (Languages: fr_fr for mod: maple_mc_tutorial), Lang (Languages: de_de for mod: maple_mc_tutorial), Lang (Languages: es_es for mod: maple_mc_tutorial), Lang (Languages: pt_pt for mod: maple_mc_tutorial), Lang (Languages: it_it for mod: maple_mc_tutorial), Lang (Languages: ko_kr for mod: maple_mc_tutorial)]
+083fec80936406216a46c8cd39aca13ad7463366 assets/maple_mc_tutorial/blockstates/example_block.json
+0f113025d86b6e44d601ec2e8111dd066e3f3bce assets/maple_mc_tutorial/items/example_block.json
+8a9f99215537bcf7dbe5c8fcbd4920954239ce0c assets/maple_mc_tutorial/items/example_item.json
+17892e4df7862d2d3c718e7f04a84dbeb63f3f55 assets/maple_mc_tutorial/lang/en_us.json
+90bf5f74ed938385ecaa7cba1b07c53f050cdee1 assets/maple_mc_tutorial/lang/zh_cn.json
+ba1c7f49f105f2918f1feb4eda69c1931afe2310 assets/maple_mc_tutorial/models/block/example_block.json
+8b5d90473287d993ac7674fff7d59af035f91a31 assets/maple_mc_tutorial/models/item/example_item.json
+6cfe0f326f7e1d3cf7ed54f0a66371bacc5672bc data/maple_mc_tutorial/loot_table/blocks/example_block.json
