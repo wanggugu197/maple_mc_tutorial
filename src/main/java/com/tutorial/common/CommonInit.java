@@ -15,5 +15,7 @@ public class CommonInit {
         CommonInit.modBus = modBus;
         TutorialLangHandler.init();
         TutorialRegistration.init();
+
+        simpleItemRegistration.init();
     }
 }
