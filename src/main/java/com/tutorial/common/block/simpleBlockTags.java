@@ -1,4 +1,4 @@
-package com.tutorial.common;
+package com.tutorial.common.block;
 
 import com.tutorial.MapleMCTutorial;
 

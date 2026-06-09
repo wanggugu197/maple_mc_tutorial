@@ -1,54 +1,52 @@
+# Maple MC Tutorial
 
-# Maple-MDK-26.1.2-ModDevGradle
+一个基于 NeoForge 的 Minecraft 模组开发教程项目，旨在帮助开发者快速上手模组开发。
 
-本库基于 NeoForge MDK 修改，旨在简化模组开发流程，提供更好的开发体验。
+## 📖 项目简介
 
-## 修改内容
+本项目是一个完整的 Minecraft 模组开发示例。
 
-- **Gradle 配置优化**：整合版本管理，统一依赖配置
-- **依赖更新**：适配 Minecraft 26.1.2 和 NeoForge 26.1.2.71+
-- **配置系统增强**：提供完整的配置示例和注释
-- **代码结构优化**：清晰的目录结构和代码组织
 
-## 开发环境要求
+## 🛠️ 开发环境要求
 
-- JDK 25 或更高版本
-- IntelliJ IDEA 或 Eclipse
-- Gradle 9.x
+| 依赖 | 版本 |
+|------|------|
+| Java Development Kit | 25+ |
+| IntelliJ IDEA / Eclipse | 最新版 |
+| Gradle | 9.x (内置) |
+| NeoForge | 26.1.2.71+ |
 
-## 鸣谢
+## 🚀 快速开始
 
-本项目参考了以下优秀开源项目：
+### 1. 克隆项目
 
-- [GregTechCEu](https://github.com/GregTechCEu) - 模组开发框架参考
-- [GregTech-Odyssey](https://github.com/GregTech-Odyssey) - 模组开发框架参考
-- [Creators-of-Create](https://github.com/Creators-of-Create) - Gradle 配置参考
+```bash
+git clone https://github.com/your-repo/Maple-MC-Tutorial.git
+cd Maple-MC-Tutorial
+```
 
-感谢这些项目的开发者们分享他们的知识和代码！
+### 2. 导入到 IDE
 
----
+**IntelliJ IDEA:**
+- 打开 `File > Open`，选择项目根目录
+- 等待 Gradle 同步完成
+- 运行 `gradlew genSources` 生成源代码
 
-Installation information
-=======
+**Eclipse:**
+- 运行 `gradlew eclipse` 生成 Eclipse 项目文件
+- 导入生成的项目
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+### 3. 运行游戏
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+```bash
+# 运行客户端
+gradlew runClient
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+# 运行服务端
+gradlew runServer
+```
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+## 📝 许可证
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+本项目基于 MIT 许可证开源。详见 [LICENSE](LICENSE) 文件。
+你可以使用本模组作为基础，进行自己的模组开发。

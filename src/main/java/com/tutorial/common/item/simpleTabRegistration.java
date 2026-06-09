@@ -1,4 +1,4 @@
-package com.tutorial.common;
+package com.tutorial.common.item;
 
 import net.minecraft.world.item.CreativeModeTab;
 
@@ -7,7 +7,7 @@ import com.gto.registrylib.util.entry.RegistryEntry;
 import java.util.Map;
 
 import static com.tutorial.MapleMCTutorial.REGISTRY;
-import static com.tutorial.common.simpleItemRegistration.COPPER_COIN;
+import static com.tutorial.common.item.simpleItemRegistration.COPPER_COIN;
 
 public class simpleTabRegistration {
 

@@ -1,12 +1,12 @@
-package com.tutorial.common;
+package com.tutorial.common.item;
 
 import net.minecraft.world.item.Item;
 
 import com.gto.registrylib.util.entry.ItemEntry;
 
 import static com.tutorial.MapleMCTutorial.REGISTRY;
-import static com.tutorial.common.simpleItemTags.ITEM_COIN;
-import static com.tutorial.common.simpleTabRegistration.TAB_SIMPLE;
+import static com.tutorial.common.item.simpleItemTags.ITEM_COIN;
+import static com.tutorial.common.item.simpleTabRegistration.TAB_SIMPLE;
 
 public class simpleItemRegistration {
 

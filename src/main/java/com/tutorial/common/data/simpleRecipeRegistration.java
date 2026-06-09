@@ -1,4 +1,4 @@
-package com.tutorial.common;
+package com.tutorial.common.data;
 
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.world.item.Items;
@@ -6,8 +6,8 @@ import net.minecraft.world.item.Items;
 import com.gto.registrylib.util.DataIngredient;
 
 import static com.tutorial.MapleMCTutorial.REGISTRY;
-import static com.tutorial.common.simpleBlockRegistration.COPPER_COIN_ORE_BLOCK;
-import static com.tutorial.common.simpleItemRegistration.COPPER_COIN;
+import static com.tutorial.common.block.simpleBlockRegistration.COPPER_COIN_ORE_BLOCK;
+import static com.tutorial.common.item.simpleItemRegistration.COPPER_COIN;
 
 public class simpleRecipeRegistration {
 

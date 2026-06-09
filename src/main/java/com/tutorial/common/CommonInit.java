@@ -1,5 +1,10 @@
 package com.tutorial.common;
 
+import com.tutorial.common.block.simpleBlockRegistration;
+import com.tutorial.common.block.simpleBlockTags;
+import com.tutorial.common.data.simpleRecipeRegistration;
+import com.tutorial.common.item.simpleItemRegistration;
+import com.tutorial.common.item.simpleItemTags;
 import com.tutorial.data.lang.TutorialLangHandler;
 
 import net.neoforged.bus.api.IEventBus;
