@@ -21,5 +21,7 @@ public class CommonInit {
 
         simpleItemRegistration.init();
         simpleBlockRegistration.init();
+
+        simpleRecipeRegistration.init();
     }
 }

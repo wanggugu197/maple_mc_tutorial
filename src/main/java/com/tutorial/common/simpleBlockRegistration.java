@@ -24,6 +24,6 @@ public class simpleBlockRegistration {
             .loot((t, b) -> t.add(b, t.createOreDrop(b, COPPER_COIN.asItem())))
             .addTag(BLOCK_COIN_ORE)
             .defaultItemTab(TAB_SIMPLE.getKey())
-            .item(i->i.addTag(ITEM_COIN_ORE))
+            .item(i -> i.addTag(ITEM_COIN_ORE))
             .register();
 }

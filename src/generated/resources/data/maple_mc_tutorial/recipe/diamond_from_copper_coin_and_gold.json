@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "maple_mc_tutorial:copper_coin",
+    "G": "minecraft:gold_ingot"
+  },
+  "pattern": [
+    "CCC",
+    "CGC",
+    "CCC"
+  ],
+  "result": {
+    "id": "minecraft:diamond"
+  }
+}
