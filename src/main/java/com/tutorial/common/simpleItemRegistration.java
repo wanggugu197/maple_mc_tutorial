@@ -1,9 +1,11 @@
 package com.tutorial.common;
 
-import com.gto.registrylib.util.entry.ItemEntry;
 import net.minecraft.world.item.Item;
 
+import com.gto.registrylib.util.entry.ItemEntry;
+
 import static com.tutorial.MapleMCTutorial.REGISTRY;
+import static com.tutorial.common.simpleItemTags.ITEM_COIN;
 import static com.tutorial.common.simpleTabRegistration.TAB_SIMPLE;
 
 public class simpleItemRegistration {
@@ -15,5 +17,6 @@ public class simpleItemRegistration {
             .langCn("铜币")
             .lang("1 dollar")
             .addTab(TAB_SIMPLE.getKey())
+            .addTag(ITEM_COIN)
             .register();
 }

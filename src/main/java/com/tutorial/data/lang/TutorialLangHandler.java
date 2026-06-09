@@ -12,7 +12,6 @@ public class TutorialLangHandler {
     }
 
     public static void init() {
-
         addLang("example.example.example", "示例", "Example");
     }
 }

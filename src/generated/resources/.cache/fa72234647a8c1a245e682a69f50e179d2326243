@@ -1,0 +1,18 @@
+// 26.1.2	2026-06-08T22:46:40.3138399	RegistryCore Provider for maple_mc_tutorial [, Loot Tables, Advancements, Datapack Registries, Tags (enchantments), Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Model Definitions - maple_mc_tutorial, Lang (Languages: en_us for mod: maple_mc_tutorial), maple_mc_tutorial, Lang (Languages: en_ud for mod: maple_mc_tutorial), Lang (Languages: zh_cn for mod: maple_mc_tutorial), Lang (Languages: zh_tw for mod: maple_mc_tutorial), Lang (Languages: ja_jp for mod: maple_mc_tutorial), Lang (Languages: ru_ru for mod: maple_mc_tutorial), Lang (Languages: fr_fr for mod: maple_mc_tutorial), Lang (Languages: de_de for mod: maple_mc_tutorial), Lang (Languages: es_es for mod: maple_mc_tutorial), Lang (Languages: pt_pt for mod: maple_mc_tutorial), Lang (Languages: it_it for mod: maple_mc_tutorial), Lang (Languages: ko_kr for mod: maple_mc_tutorial)]
+c28b2ef05751b3c2addfa5ca4832d6f5585e08c9 assets/maple_mc_tutorial/blockstates/copper_coin_ore.json
+083fec80936406216a46c8cd39aca13ad7463366 assets/maple_mc_tutorial/blockstates/example_block.json
+6772306c8f4b0c6a4adc59910b840ca75ad6e610 assets/maple_mc_tutorial/items/copper_coin.json
+0f443704978a7f71a35098c16c3d9fe09e581d93 assets/maple_mc_tutorial/items/copper_coin_ore.json
+0f113025d86b6e44d601ec2e8111dd066e3f3bce assets/maple_mc_tutorial/items/example_block.json
+8a9f99215537bcf7dbe5c8fcbd4920954239ce0c assets/maple_mc_tutorial/items/example_item.json
+d74f16525d13d15d192faea7311d9f6d31584d21 assets/maple_mc_tutorial/lang/en_us.json
+d6249fdf29184f2d9cf214881019fc77fb90df6b assets/maple_mc_tutorial/lang/zh_cn.json
+a0bd3c139382cc73507b2a8fa7db36c5be98d2ff assets/maple_mc_tutorial/models/block/copper_coin_ore.json
+ba1c7f49f105f2918f1feb4eda69c1931afe2310 assets/maple_mc_tutorial/models/block/example_block.json
+cd4f0b090e1d3837abd3b7f96c82173baf3676da assets/maple_mc_tutorial/models/item/copper_coin.json
+8b5d90473287d993ac7674fff7d59af035f91a31 assets/maple_mc_tutorial/models/item/example_item.json
+7453971c33acd074ef3f9681df55d9f3f3577b6f data/maple_mc_tutorial/loot_table/blocks/copper_coin_ore.json
+6cfe0f326f7e1d3cf7ed54f0a66371bacc5672bc data/maple_mc_tutorial/loot_table/blocks/example_block.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/maple_mc_tutorial/tags/block/coin_ore.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/maple_mc_tutorial/tags/item/coin.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/maple_mc_tutorial/tags/item/coin_ore.json

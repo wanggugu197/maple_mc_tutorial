@@ -3,6 +3,7 @@ package com.tutorial;
 import com.tutorial.common.CommonInit;
 import com.tutorial.config.TutorialConfig;
 
+import net.minecraft.resources.Identifier;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
@@ -38,5 +39,9 @@ public class MapleMCTutorial {
         modContainer.registerConfig(ModConfig.Type.COMMON, TutorialConfig.SPEC);
         // 初始化内容
         CommonInit.init(modEventBus);
+    }
+
+    public static Identifier id(String path) {
+        return Identifier.fromNamespaceAndPath(MODID, path);
     }
 }

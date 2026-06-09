@@ -16,6 +16,10 @@ public class CommonInit {
         TutorialLangHandler.init();
         TutorialRegistration.init();
 
+        simpleItemTags.init();
+        simpleBlockTags.init();
+
         simpleItemRegistration.init();
+        simpleBlockRegistration.init();
     }
 }

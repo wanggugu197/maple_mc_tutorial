@@ -1,10 +1,5 @@
 package com.tutorial.common;
 
-import com.gto.registrylib.composite.ComponentItem;
-import com.gto.registrylib.tooltip.SubNode;
-import net.minecraft.network.chat.Component;
-import net.minecraft.tags.ItemTags;
-import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 

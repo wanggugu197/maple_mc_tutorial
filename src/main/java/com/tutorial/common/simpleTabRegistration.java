@@ -1,7 +1,8 @@
 package com.tutorial.common;
 
-import com.gto.registrylib.util.entry.RegistryEntry;
 import net.minecraft.world.item.CreativeModeTab;
+
+import com.gto.registrylib.util.entry.RegistryEntry;
 
 import java.util.Map;
 
