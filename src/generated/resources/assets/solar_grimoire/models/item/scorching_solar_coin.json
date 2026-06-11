@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "solar_grimoire:item/scorching_solar_coin"
+  }
+}

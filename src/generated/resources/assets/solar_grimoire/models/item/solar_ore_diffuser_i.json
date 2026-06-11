@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "solar_grimoire:item/solar_ore_diffuser_i"
+  }
+}

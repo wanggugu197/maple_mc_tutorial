@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "solar_grimoire:copper_coin_ore"
+  ],
+  "result": {
+    "count": 9,
+    "id": "solar_grimoire:copper_coin"
+  }
+}
