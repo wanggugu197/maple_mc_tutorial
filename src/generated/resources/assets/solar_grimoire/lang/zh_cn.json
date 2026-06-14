@@ -1,5 +1,8 @@
 {
   "block.solar_grimoire.copper_coin_ore": "铜币矿石",
+  "block.solar_grimoire.solar_accumulator_i": "太阳能量聚能器 I",
+  "block.solar_grimoire.solar_accumulator_ii": "太阳能量聚能器 II",
+  "block.solar_grimoire.solar_accumulator_iii": "太阳能量聚能器 III",
   "example.example.example": "示例",
   "item.solar_grimoire.blaze_solar_coin": "炎阳币",
   "item.solar_grimoire.copper_coin": "铜币",

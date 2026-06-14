@@ -75,6 +75,7 @@ public class SolarItemRegistration {
     /** 太阳矿石扩散器 I 级：基础款，范围 3x3x3，每次消耗 200 能量 */
     public static final ItemEntry<ComponentItem> SOLAR_ORE_DIFFUSER_I = REGISTRY
             .componentItem("solar_ore_diffuser_i")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.I).defaultProperties())
             .langCn("太阳矿石扩散器 I")
             .lang("Solar Ore Diffuser I")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -85,6 +86,7 @@ public class SolarItemRegistration {
     /** 太阳矿石扩散器 II 级：进阶款，范围 5x5x5，每次消耗 400 能量 */
     public static final ItemEntry<ComponentItem> SOLAR_ORE_DIFFUSER_II = REGISTRY
             .componentItem("solar_ore_diffuser_ii")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.II).defaultProperties())
             .langCn("太阳矿石扩散器 II")
             .lang("Solar Ore Diffuser II")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -95,6 +97,7 @@ public class SolarItemRegistration {
     /** 太阳矿石扩散器 III 级：至尊款，范围 7x7x7，每次消耗 400 能量 */
     public static final ItemEntry<ComponentItem> SOLAR_ORE_DIFFUSER_III = REGISTRY
             .componentItem("solar_ore_diffuser_iii")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.III).defaultProperties())
             .langCn("太阳矿石扩散器 III")
             .lang("Solar Ore Diffuser III")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -109,6 +112,7 @@ public class SolarItemRegistration {
     /** 太阳法杖 I 级：基础款，每次消耗 50 能量 */
     public static final ItemEntry<ComponentItem> SOLAR_WAND_I = REGISTRY
             .componentItem("solar_wand_i")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.I).defaultProperties())
             .langCn("太阳法杖 I")
             .lang("Solar Wand I")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -119,6 +123,7 @@ public class SolarItemRegistration {
     /** 太阳法杖 II 级：进阶款，每次消耗 100 能量（火球火焰持续时间更长） */
     public static final ItemEntry<ComponentItem> SOLAR_WAND_II = REGISTRY
             .componentItem("solar_wand_ii")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.II).defaultProperties())
             .langCn("太阳法杖 II")
             .lang("Solar Wand II")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -129,6 +134,7 @@ public class SolarItemRegistration {
     /** 太阳法杖 III 级：至尊款，每次消耗 200 能量（火球火焰持续时间最长） */
     public static final ItemEntry<ComponentItem> SOLAR_WAND_III = REGISTRY
             .componentItem("solar_wand_iii")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.III).defaultProperties())
             .langCn("太阳法杖 III")
             .lang("Solar Wand III")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -143,6 +149,7 @@ public class SolarItemRegistration {
     /** 太阳治愈法杖 I 级：消耗 100 能量，恢复 4 生命值（2 心） */
     public static final ItemEntry<ExtComponentItem> SOLAR_HEAL_STAFF_I = REGISTRY
             .extComponentItem("solar_heal_staff_i")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.I).defaultProperties())
             .langCn("太阳治愈法杖 I")
             .lang("Solar Heal Staff I")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -153,6 +160,7 @@ public class SolarItemRegistration {
     /** 太阳治愈法杖 II 级：消耗 250 能量，恢复 10 生命值（5 心） */
     public static final ItemEntry<ExtComponentItem> SOLAR_HEAL_STAFF_II = REGISTRY
             .extComponentItem("solar_heal_staff_ii")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.II).defaultProperties())
             .langCn("太阳治愈法杖 II")
             .lang("Solar Heal Staff II")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -163,6 +171,7 @@ public class SolarItemRegistration {
     /** 太阳治愈法杖 III 级：消耗 500 能量，恢复 20 生命值（10 心） */
     public static final ItemEntry<ExtComponentItem> SOLAR_HEAL_STAFF_III = REGISTRY
             .extComponentItem("solar_heal_staff_iii")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.III).defaultProperties())
             .langCn("太阳治愈法杖 III")
             .lang("Solar Heal Staff III")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -178,6 +187,7 @@ public class SolarItemRegistration {
     /** 太阳万象权杖 I 级：扩散(200能量/2~4块/范围3) | 火球(50能量/1个/燃烧3秒) | 治愈(100能量/4生命值) */
     public static final ItemEntry<ExtComponentItem> SOLAR_MULTITOOL_I = REGISTRY
             .extComponentItem("solar_multitool_i")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.I).defaultProperties())
             .langCn("太阳万象权杖 I")
             .lang("Solar Multitool I")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -191,6 +201,7 @@ public class SolarItemRegistration {
     /** 太阳万象权杖 II 级：扩散(300能量/4~8块/范围5) | 火球(100能量/5个/燃烧5秒) | 治愈(250能量/10生命值) */
     public static final ItemEntry<ExtComponentItem> SOLAR_MULTITOOL_II = REGISTRY
             .extComponentItem("solar_multitool_ii")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.II).defaultProperties())
             .langCn("太阳万象权杖 II")
             .lang("Solar Multitool II")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())
@@ -204,6 +215,7 @@ public class SolarItemRegistration {
     /** 太阳万象权杖 III 级：扩散(400能量/8~16块/范围7) | 火球(200能量/13个/燃烧8秒) | 治愈(500能量/20生命值) */
     public static final ItemEntry<ExtComponentItem> SOLAR_MULTITOOL_III = REGISTRY
             .extComponentItem("solar_multitool_iii")
+            .properties(new SolarEnergyCoreAttachment(SolarCoreLevel.III).defaultProperties())
             .langCn("太阳万象权杖 III")
             .lang("Solar Multitool III")
             .addTab(TAB_SOLAR_GRIMOIRE.getKey())

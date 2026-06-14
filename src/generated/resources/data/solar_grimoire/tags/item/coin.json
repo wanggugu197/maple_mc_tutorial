@@ -1,17 +1,17 @@
 {
   "values": [
-    "solar_grimoire:eternal_solar_coin",
     "solar_grimoire:iron_coin",
-    "solar_grimoire:holy_solar_coin",
+    "solar_grimoire:gold_coin",
+    "solar_grimoire:copper_coin",
+    "solar_grimoire:eternal_solar_coin",
     "solar_grimoire:silver_coin",
+    "solar_grimoire:solar_coin",
+    "solar_grimoire:holy_solar_coin",
     "solar_grimoire:diamond_coin",
-    "solar_grimoire:netherite_coin",
     "solar_grimoire:scorching_solar_coin",
     "solar_grimoire:radiant_solar_coin",
     "solar_grimoire:blaze_solar_coin",
-    "solar_grimoire:solar_coin",
-    "solar_grimoire:gold_coin",
-    "solar_grimoire:copper_coin",
+    "solar_grimoire:netherite_coin",
     "solar_grimoire:emerald_coin"
   ]
 }
