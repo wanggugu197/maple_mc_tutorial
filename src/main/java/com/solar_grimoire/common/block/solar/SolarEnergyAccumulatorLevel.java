@@ -1,0 +1,21 @@
+package com.solar_grimoire.common.block.solar;
+
+import lombok.Getter;
+
+public enum SolarEnergyAccumulatorLevel {
+
+    I(5000, 2),
+    II(15000, 4),
+    III(50000, 8);
+
+    @Getter
+    private final long maxEnergy;
+
+    @Getter
+    private final long energyPerTick;
+
+    SolarEnergyAccumulatorLevel(long maxEnergy, long energyPerTick) {
+        this.maxEnergy = maxEnergy;
+        this.energyPerTick = energyPerTick;
+    }
+}

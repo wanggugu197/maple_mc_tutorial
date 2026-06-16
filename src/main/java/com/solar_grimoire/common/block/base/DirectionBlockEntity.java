@@ -15,32 +15,10 @@ import org.jspecify.annotations.NonNull;
 
 /**
  * 方块实体公共基类。
- * ----------------------------------------------------------------------------
- * 统一提供以下能力，所有继承于 {@link BaseRotatedBlock} / {@link BaseVerticalBlock}
- * 的方块实体都应从此类派生：
- * <p>
- * <ul>
- * <li>{@link #getFacing()}：统一获取方块朝向的便捷方法，自动区分
- * 水平旋转 / 垂直旋转两种基类</li>
- * <li>{@link #getUpdateTag(HolderLookup.Provider)}：用于服务端 → 客户端
- * 的初始区块加载数据同步</li>
- * <li>{@link #getUpdatePacket()}：用于运行时状态变化的网络包同步
- * （配合 {@link BlockEntity#setChanged()} 使用）</li>
- * </ul>
- * <p>
- * 设计注意：
- * <ul>
- * <li>{@code getFacing()} 每次直接读取 {@code getBlockState()}，
- * 不做缓存，以支持运行时被扳手旋转后立即更新</li>
- * <li>同步协议使用"写回自定义数据 + 生成数据包"的标准方式，
- * 子类只需实现 saveAdditional / loadAdditional 即可自动获得
- * 同步能力</li>
- * </ul>
- * ----------------------------------------------------------------------------
  */
-public abstract class BaseBlockEntity extends BlockEntity {
+public abstract class DirectionBlockEntity extends BlockEntity {
 
-    protected BaseBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
+    protected DirectionBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
         super(type, pos, state);
     }
 
@@ -54,7 +32,7 @@ public abstract class BaseBlockEntity extends BlockEntity {
      */
     public Direction getFacing() {
         BlockState state = getBlockState();
-        return state.getBlock() instanceof BaseRotatedBlock ? state.getValue(BaseRotatedBlock.FACING) : state.getValue(BaseVerticalBlock.FACING);
+        return state.getBlock() instanceof BaseDirectionBlock ? state.getValue(BaseDirectionBlock.FACING) : state.getBlock() instanceof BaseRotatedBlock ? state.getValue(BaseRotatedBlock.FACING) : state.getValue(BaseVerticalBlock.FACING);
     }
 
     /**

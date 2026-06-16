@@ -162,11 +162,10 @@ public class SolarOreDiffuserAttachment extends ItemAttachment<ComponentItem> {
         ServerLevel serverLevel = (ServerLevel) world;
         for (int i = 0; i < count; i++) {
             // 使用被点击方块的状态作为目标（即扩散"自身"），保持原方块的所有 BlockState 属性
-            BlockState targetState = clickedState;
             // 在服务器世界中设置方块，UPDATE_ALL 标志通知周围方块刷新与邻居更新
             serverLevel.setBlock(
                     convertible.get(i),
-                    targetState,
+                    clickedState,
                     BLOCK_UPDATE_FLAGS);
         }
 

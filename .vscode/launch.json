@@ -1,0 +1,137 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Clean Client",
+      "presentation": {
+        "group": "Mod Development - solar_grimoire",
+        "order": 0
+      },
+      "projectName": "solar_grimoire",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\cleanClientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\cleanClientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Clean Server",
+      "presentation": {
+        "group": "Mod Development - solar_grimoire",
+        "order": 1
+      },
+      "projectName": "solar_grimoire",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\cleanServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\cleanServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+      ],
+      "cwd": "${workspaceFolder}\\run\\server",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - solar_grimoire",
+        "order": 2
+      },
+      "projectName": "solar_grimoire",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+      ],
+      "cwd": "${workspaceFolder}\\run\\client",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Data Generation",
+      "presentation": {
+        "group": "Mod Development - solar_grimoire",
+        "order": 3
+      },
+      "projectName": "solar_grimoire",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+      ],
+      "cwd": "${workspaceFolder}\\run\\data",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Game Tests",
+      "presentation": {
+        "group": "Mod Development - solar_grimoire",
+        "order": 4
+      },
+      "projectName": "solar_grimoire",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\gameTestServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+      ],
+      "cwd": "${workspaceFolder}\\run\\gametest",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - solar_grimoire",
+        "order": 5
+      },
+      "projectName": "solar_grimoire",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+      ],
+      "cwd": "${workspaceFolder}\\run\\server",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}

@@ -1,8 +1,11 @@
 package com.solar_grimoire.common.block;
 
-import com.solar_grimoire.common.block.accumulator.SolarEnergyAccumulatorBlock;
-import com.solar_grimoire.common.block.accumulator.SolarEnergyAccumulatorBlockEntity;
-import com.solar_grimoire.common.block.accumulator.SolarEnergyAccumulatorLevel;
+import com.solar_grimoire.common.block.enums.SolarBatteryBlock;
+import com.solar_grimoire.common.block.enums.SolarBatteryBlockEntity;
+import com.solar_grimoire.common.block.enums.SolarEnergyAccumulatorBlock;
+import com.solar_grimoire.common.block.enums.SolarEnergyAccumulatorBlockEntity;
+import com.solar_grimoire.common.block.solar.SolarBatteryLevel;
+import com.solar_grimoire.common.block.solar.SolarEnergyAccumulatorLevel;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -74,22 +77,52 @@ public class SolarBlockRegistration {
             .simpleItem()
             .register();
 
-    // ── BlockEntityType ──────────────────────────────────────────────────
-
-    /**
-     * 3 个等级的方块共用一个 BlockEntityType。
-     * <p>
-     * 通过 BlockEntityType.Builder 的工厂函数创建 BlockEntity 时，
-     * 会调用双参数构造器（pos, state）并在其中通过
-     * 查询方块状态来确定等级参数。
-     * <p>
-     * validBlock 声明将 3 个等级的方块都绑定到这个 BlockEntityType，
-     * 使得 MC 在加载/放置这 3 个方块时都能创建正确的实体。
-     */
     public static final BlockEntityTypeEntry<SolarEnergyAccumulatorBlockEntity> BLOCK_ENTITY_SOLAR_ACCUMULATOR = REGISTRY.blockEntity(REGISTRY, "solar_accumulator",
             (_, p, s) -> new SolarEnergyAccumulatorBlockEntity(p, s))
             .validBlock(SOLAR_ACCUMULATOR_I)
             .validBlock(SOLAR_ACCUMULATOR_II)
             .validBlock(SOLAR_ACCUMULATOR_III)
+            .register();
+
+    // ── 电池方块（I/II/III）──────────────────────────────────────────────
+
+    public static final BlockEntry<SolarBatteryBlock> SOLAR_BATTERY_I = REGISTRY
+            .block("solar_battery_i", props -> new SolarBatteryBlock(SolarBatteryLevel.I, props))
+            .langCn("太阳能量电池 I")
+            .lang("Solar Energy Battery I")
+            .initialProperties(() -> Blocks.IRON_BLOCK)
+            .properties(p -> p.strength(3.0F, 6.0F).sound(SoundType.METAL).lightLevel((_) -> 8))
+            .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
+            .defaultLoot()
+            .simpleItem()
+            .register();
+
+    public static final BlockEntry<SolarBatteryBlock> SOLAR_BATTERY_II = REGISTRY
+            .block("solar_battery_ii", props -> new SolarBatteryBlock(SolarBatteryLevel.II, props))
+            .langCn("太阳能量电池 II")
+            .lang("Solar Energy Battery II")
+            .initialProperties(() -> Blocks.IRON_BLOCK)
+            .properties(p -> p.strength(3.5F, 7.0F).sound(SoundType.METAL).lightLevel((_) -> 10))
+            .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
+            .defaultLoot()
+            .simpleItem()
+            .register();
+
+    public static final BlockEntry<SolarBatteryBlock> SOLAR_BATTERY_III = REGISTRY
+            .block("solar_battery_iii", props -> new SolarBatteryBlock(SolarBatteryLevel.III, props))
+            .langCn("太阳能量电池 III")
+            .lang("Solar Energy Battery III")
+            .initialProperties(() -> Blocks.DIAMOND_BLOCK)
+            .properties(p -> p.strength(4.0F, 8.0F).sound(SoundType.METAL).lightLevel((_) -> 15))
+            .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
+            .defaultLoot()
+            .simpleItem()
+            .register();
+
+    public static final BlockEntityTypeEntry<SolarBatteryBlockEntity> BLOCK_ENTITY_SOLAR_BATTERY = REGISTRY.blockEntity(REGISTRY, "solar_battery",
+            (_, p, s) -> new SolarBatteryBlockEntity(p, s))
+            .validBlock(SOLAR_BATTERY_I)
+            .validBlock(SOLAR_BATTERY_II)
+            .validBlock(SOLAR_BATTERY_III)
             .register();
 }

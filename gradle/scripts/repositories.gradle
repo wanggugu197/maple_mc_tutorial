@@ -118,4 +118,6 @@ repositories {
     }
     // GT Odyssey
     maven { url = 'https://maven.gtodyssey.com/releases' }
+    // ldLib2 仓库
+    maven { url = "https://maven.firstdark.dev/snapshots" }
 }

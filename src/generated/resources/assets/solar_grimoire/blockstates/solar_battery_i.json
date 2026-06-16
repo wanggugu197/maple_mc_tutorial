@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "solar_grimoire:block/solar_battery_i"
+    }
+  }
+}
