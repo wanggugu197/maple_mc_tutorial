@@ -1,11 +1,11 @@
 package com.solar_grimoire.common.block;
 
-import com.solar_grimoire.common.block.enums.SolarBatteryBlock;
-import com.solar_grimoire.common.block.enums.SolarBatteryBlockEntity;
-import com.solar_grimoire.common.block.enums.SolarEnergyAccumulatorBlock;
-import com.solar_grimoire.common.block.enums.SolarEnergyAccumulatorBlockEntity;
-import com.solar_grimoire.common.block.solar.SolarBatteryLevel;
-import com.solar_grimoire.common.block.solar.SolarEnergyAccumulatorLevel;
+import com.solar_grimoire.common.block.solar.SolarBatteryBlock;
+import com.solar_grimoire.common.block.solar.SolarBatteryBlockEntity;
+import com.solar_grimoire.common.block.solar.SolarEnergyAccumulatorBlock;
+import com.solar_grimoire.common.block.solar.SolarEnergyAccumulatorBlockEntity;
+import com.solar_grimoire.common.block.enums.SolarBatteryLevel;
+import com.solar_grimoire.common.block.enums.SolarEnergyAccumulatorLevel;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;

@@ -12,11 +12,11 @@
       "projectName": "solar_grimoire",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\cleanClientRunProgramArgs.txt"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\cleanClientRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\cleanClientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\cleanClientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\main;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\client;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\test;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\extra;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\clientExtra"
       ],
       "cwd": "${workspaceFolder}\\run",
       "env": {},
@@ -34,11 +34,11 @@
       "projectName": "solar_grimoire",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\cleanServerRunProgramArgs.txt"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\cleanServerRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\cleanServerRunVmArgs.txt",
-        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\cleanServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\main;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\client;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\test;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\extra;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\clientExtra"
       ],
       "cwd": "${workspaceFolder}\\run\\server",
       "env": {},
@@ -56,11 +56,11 @@
       "projectName": "solar_grimoire",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\clientRunProgramArgs.txt"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\clientRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\main;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\client;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\test;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\extra;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\clientExtra"
       ],
       "cwd": "${workspaceFolder}\\run\\client",
       "env": {},
@@ -78,11 +78,11 @@
       "projectName": "solar_grimoire",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\dataRunProgramArgs.txt"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\dataRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\main;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\client;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\test;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\extra;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\clientExtra"
       ],
       "cwd": "${workspaceFolder}\\run\\data",
       "env": {},
@@ -100,11 +100,11 @@
       "projectName": "solar_grimoire",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\gameTestServerRunProgramArgs.txt"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\gameTestServerRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\gameTestServerRunVmArgs.txt",
-        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\main;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\client;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\test;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\extra;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\clientExtra"
       ],
       "cwd": "${workspaceFolder}\\run\\gametest",
       "env": {},
@@ -122,11 +122,11 @@
       "projectName": "solar_grimoire",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\serverRunProgramArgs.txt"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\serverRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@F:\\git\\Maple MC Tutorial\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\main;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\client;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\test;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\extra;solar_grimoire%%F:\\git\\Maple MC Tutorial\\bin\\clientExtra"
+        "@F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dsolar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\main;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\client;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\test;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\extra;solar_grimoire%%F:\\GitHub\\Maple-MDK-26.1.2-ModDevGradle\\bin\\clientExtra"
       ],
       "cwd": "${workspaceFolder}\\run\\server",
       "env": {},

@@ -1,12 +1,12 @@
-package com.solar_grimoire.common.block.solar;
+package com.solar_grimoire.common.block.enums;
 
 import lombok.Getter;
 
-public enum SolarBatteryLevel {
+public enum SolarEnergyAccumulatorLevel {
 
-    I(50000, 1),
-    II(600000, 3),
-    III(20000000, 5);
+    I(5000, 2),
+    II(15000, 4),
+    III(50000, 8);
 
     @Getter
     private final long maxEnergy;
@@ -14,7 +14,7 @@ public enum SolarBatteryLevel {
     @Getter
     private final long energyPerTick;
 
-    SolarBatteryLevel(long maxEnergy, long energyPerTick) {
+    SolarEnergyAccumulatorLevel(long maxEnergy, long energyPerTick) {
         this.maxEnergy = maxEnergy;
         this.energyPerTick = energyPerTick;
     }
