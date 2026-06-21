@@ -1,8 +1,10 @@
 package com.solar_grimoire.common.block.enums;
 
+import com.solar_grimoire.common.block.base.ISolarLevel;
+
 import lombok.Getter;
 
-public enum SolarEnergyAccumulatorLevel {
+public enum SolarEnergyAccumulatorLevel implements ISolarLevel {
 
     I(5000, 2),
     II(15000, 4),

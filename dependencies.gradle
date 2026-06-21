@@ -8,8 +8,8 @@ dependencies {
     localRuntime(forge.jade)
 
     localRuntime(forge.ae2)
-    localRuntime(forge.ldlib2)
+    implementation(forge.ldlib2)
 
-    localRuntime("com.gto:odysseyindustrial:1.0.0-dev")
-    clientLocalRuntime("me.lucko:spark:1.10.172-neoforge")
+    // localRuntime("com.gto:odysseyindustrial:1.0.0-dev")
+    // clientLocalRuntime("me.lucko:spark:1.10.172-neoforge")
 }

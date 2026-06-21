@@ -9,6 +9,8 @@ import com.solar_grimoire.common.item.component.SolarEnergyDataComponent;
 import com.solar_grimoire.data.lang.LangHandler;
 
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.capabilities.Capabilities;
+import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 
 /**
  * 通用初始化类
@@ -30,5 +32,10 @@ public class CommonInit {
         SolarBlockRegistration.init();
 
         simpleRecipeRegistration.init();
+
+        modBus.addListener(RegisterCapabilitiesEvent.class, event -> event.registerBlockEntity(
+                Capabilities.Item.BLOCK,
+                SolarBlockRegistration.BLOCK_ENTITY_SOLAR_STORAGE_BOX.get(),
+                (blockEntity, _) -> blockEntity.getItemHandler()));
     }
 }

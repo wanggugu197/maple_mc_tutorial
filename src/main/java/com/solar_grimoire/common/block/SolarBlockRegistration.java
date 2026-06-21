@@ -1,12 +1,18 @@
 package com.solar_grimoire.common.block;
 
+import com.solar_grimoire.common.block.enums.SolarBatteryLevel;
+import com.solar_grimoire.common.block.enums.SolarEnergyAccumulatorLevel;
+import com.solar_grimoire.common.block.enums.SolarStorageBoxLevel;
 import com.solar_grimoire.common.block.solar.SolarBatteryBlock;
 import com.solar_grimoire.common.block.solar.SolarBatteryBlockEntity;
 import com.solar_grimoire.common.block.solar.SolarEnergyAccumulatorBlock;
 import com.solar_grimoire.common.block.solar.SolarEnergyAccumulatorBlockEntity;
-import com.solar_grimoire.common.block.enums.SolarBatteryLevel;
-import com.solar_grimoire.common.block.enums.SolarEnergyAccumulatorLevel;
+import com.solar_grimoire.common.block.solar.SolarStorageBoxBlock;
+import com.solar_grimoire.common.block.solar.SolarStorageBoxBlockEntity;
 
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.world.item.component.ItemContainerContents;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
@@ -29,10 +35,11 @@ public class SolarBlockRegistration {
             .block("copper_coin_ore")
             .langCn("铜币矿石")
             .initialProperties(() -> Blocks.STONE)
-            .properties(p -> p.lightLevel((_) -> 15).sound(SoundType.WOOD))
+            .properties(p -> p.lightLevel((_) -> 15).sound(SoundType.WOOD).requiresCorrectToolForDrops())
             .loot((t, b) -> t.add(b, t.createOreDrop(b, COPPER_COIN.asItem())))
             .loot((t, b) -> t.dropOther(b, COPPER_COIN.asItem()))
             .addTag(BLOCK_COIN_ORE)
+            .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
             .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
             .item(i -> i.addTag(ITEM_COIN_ORE))
             .register();
@@ -46,7 +53,8 @@ public class SolarBlockRegistration {
             .langCn("太阳能量聚能器 I")
             .lang("Solar Energy Accumulator I")
             .initialProperties(() -> Blocks.IRON_BLOCK)
-            .properties(p -> p.strength(3.0F, 6.0F).sound(SoundType.METAL).lightLevel((_) -> 8))
+            .properties(p -> p.strength(3.0F, 6.0F).sound(SoundType.METAL).lightLevel((_) -> 8).requiresCorrectToolForDrops())
+            .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
             .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
             .simpleItem()
             .register();
@@ -58,7 +66,8 @@ public class SolarBlockRegistration {
             .langCn("太阳能量聚能器 II")
             .lang("Solar Energy Accumulator II")
             .initialProperties(() -> Blocks.IRON_BLOCK)
-            .properties(p -> p.strength(3.5F, 7.0F).sound(SoundType.METAL).lightLevel((_) -> 10))
+            .properties(p -> p.strength(3.5F, 7.0F).sound(SoundType.METAL).lightLevel((_) -> 10).requiresCorrectToolForDrops())
+            .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
             .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
             .defaultLoot()
             .simpleItem()
@@ -71,7 +80,8 @@ public class SolarBlockRegistration {
             .langCn("太阳能量聚能器 III")
             .lang("Solar Energy Accumulator III")
             .initialProperties(() -> Blocks.DIAMOND_BLOCK)
-            .properties(p -> p.strength(4.0F, 8.0F).sound(SoundType.METAL).lightLevel((_) -> 15))
+            .properties(p -> p.strength(4.0F, 8.0F).sound(SoundType.METAL).lightLevel((_) -> 15).requiresCorrectToolForDrops())
+            .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
             .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
             .defaultLoot()
             .simpleItem()
@@ -91,7 +101,8 @@ public class SolarBlockRegistration {
             .langCn("太阳能量电池 I")
             .lang("Solar Energy Battery I")
             .initialProperties(() -> Blocks.IRON_BLOCK)
-            .properties(p -> p.strength(3.0F, 6.0F).sound(SoundType.METAL).lightLevel((_) -> 8))
+            .properties(p -> p.strength(3.0F, 6.0F).sound(SoundType.METAL).lightLevel((_) -> 8).requiresCorrectToolForDrops())
+            .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
             .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
             .defaultLoot()
             .simpleItem()
@@ -102,7 +113,8 @@ public class SolarBlockRegistration {
             .langCn("太阳能量电池 II")
             .lang("Solar Energy Battery II")
             .initialProperties(() -> Blocks.IRON_BLOCK)
-            .properties(p -> p.strength(3.5F, 7.0F).sound(SoundType.METAL).lightLevel((_) -> 10))
+            .properties(p -> p.strength(3.5F, 7.0F).sound(SoundType.METAL).lightLevel((_) -> 10).requiresCorrectToolForDrops())
+            .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
             .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
             .defaultLoot()
             .simpleItem()
@@ -113,7 +125,8 @@ public class SolarBlockRegistration {
             .langCn("太阳能量电池 III")
             .lang("Solar Energy Battery III")
             .initialProperties(() -> Blocks.DIAMOND_BLOCK)
-            .properties(p -> p.strength(4.0F, 8.0F).sound(SoundType.METAL).lightLevel((_) -> 15))
+            .properties(p -> p.strength(4.0F, 8.0F).sound(SoundType.METAL).lightLevel((_) -> 15).requiresCorrectToolForDrops())
+            .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
             .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
             .defaultLoot()
             .simpleItem()
@@ -124,5 +137,50 @@ public class SolarBlockRegistration {
             .validBlock(SOLAR_BATTERY_I)
             .validBlock(SOLAR_BATTERY_II)
             .validBlock(SOLAR_BATTERY_III)
+            .register();
+
+    // ── 存储箱方块（I/II/III）──────────────────────────────────────────────
+
+    public static final BlockEntry<SolarStorageBoxBlock> SOLAR_STORAGE_BOX_I = REGISTRY
+            .block("solar_storage_box_i", props -> new SolarStorageBoxBlock(
+                    SolarStorageBoxLevel.I, props))
+            .langCn("太阳能量存储箱 I")
+            .lang("Solar Energy Storage Box I")
+            .initialProperties(() -> Blocks.IRON_BLOCK)
+            .properties(p -> p.strength(3.0F, 6.0F).sound(SoundType.METAL).lightLevel((_) -> 8).requiresCorrectToolForDrops())
+            .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
+            .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
+            .item(i->i.properties(p->p.component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)))
+            .register();
+
+    public static final BlockEntry<SolarStorageBoxBlock> SOLAR_STORAGE_BOX_II = REGISTRY
+            .block("solar_storage_box_ii", props -> new SolarStorageBoxBlock(
+                    SolarStorageBoxLevel.II, props))
+            .langCn("太阳能量存储箱 II")
+            .lang("Solar Energy Storage Box II")
+            .initialProperties(() -> Blocks.IRON_BLOCK)
+            .properties(p -> p.strength(3.5F, 7.0F).sound(SoundType.METAL).lightLevel((_) -> 10).requiresCorrectToolForDrops())
+            .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
+            .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
+            .item(i->i.properties(p->p.component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)))
+            .register();
+
+    public static final BlockEntry<SolarStorageBoxBlock> SOLAR_STORAGE_BOX_III = REGISTRY
+            .block("solar_storage_box_iii", props -> new SolarStorageBoxBlock(
+                    SolarStorageBoxLevel.III, props))
+            .langCn("太阳能量存储箱 III")
+            .lang("Solar Energy Storage Box III")
+            .initialProperties(() -> Blocks.DIAMOND_BLOCK)
+            .properties(p -> p.strength(4.0F, 8.0F).sound(SoundType.METAL).lightLevel((_) -> 15).requiresCorrectToolForDrops())
+            .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
+            .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
+            .item(i->i.properties(p->p.component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)))
+            .register();
+
+    public static final BlockEntityTypeEntry<SolarStorageBoxBlockEntity> BLOCK_ENTITY_SOLAR_STORAGE_BOX = REGISTRY.blockEntity(REGISTRY, "solar_storage_box",
+            (_, p, s) -> new SolarStorageBoxBlockEntity(p, s))
+            .validBlock(SOLAR_STORAGE_BOX_I)
+            .validBlock(SOLAR_STORAGE_BOX_II)
+            .validBlock(SOLAR_STORAGE_BOX_III)
             .register();
 }

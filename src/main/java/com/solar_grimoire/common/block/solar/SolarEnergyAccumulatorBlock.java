@@ -2,8 +2,9 @@ package com.solar_grimoire.common.block.solar;
 
 import com.solar_grimoire.common.block.SolarBlockRegistration;
 import com.solar_grimoire.common.block.base.BaseDirectionBlock;
-
+import com.solar_grimoire.common.block.base.IAutoChargeable;
 import com.solar_grimoire.common.block.enums.SolarEnergyAccumulatorLevel;
+
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -90,8 +91,8 @@ public class SolarEnergyAccumulatorBlock extends BaseDirectionBlock {
         if (level.isClientSide()) return null;
 
         return (_, _, _, entity) -> {
-            if (entity instanceof SolarEnergyAccumulatorBlockEntity coreEntity) {
-                coreEntity.tick();
+            if (entity instanceof IAutoChargeable chargeable) {
+                chargeable.tickCharge();
             }
         };
     }
