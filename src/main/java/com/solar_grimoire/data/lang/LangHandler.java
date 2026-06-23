@@ -42,5 +42,8 @@ public class LangHandler {
         addLang("solar_grimoire.module.mode_switch", "§6§l太阳模式切换", "§6§lSolar Mode Switch");
         addLang("solar_grimoire.module.diffuser", "§6§l太阳矿石扩散器", "§6§lSolar Ore Diffuser");
         addLang("solar_grimoire.module.wand", "§6§l太阳法杖", "§6§lSolar Wand");
+
+        addLang("config.jade.plugin_solar_grimoire.energy_storage", "太阳能能量显示", "Solar Energy Display");
+        addLang("solar_grimoire.jade.energy", "能量: %s / %s", "Energy: %s / %s");
     }
 }

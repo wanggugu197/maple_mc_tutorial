@@ -150,7 +150,7 @@ public class SolarBlockRegistration {
             .properties(p -> p.strength(3.0F, 6.0F).sound(SoundType.METAL).lightLevel((_) -> 8).requiresCorrectToolForDrops())
             .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
             .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
-            .item(i->i.properties(p->p.component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)))
+            .item(i -> i.properties(p -> p.component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)))
             .register();
 
     public static final BlockEntry<SolarStorageBoxBlock> SOLAR_STORAGE_BOX_II = REGISTRY
@@ -162,7 +162,7 @@ public class SolarBlockRegistration {
             .properties(p -> p.strength(3.5F, 7.0F).sound(SoundType.METAL).lightLevel((_) -> 10).requiresCorrectToolForDrops())
             .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
             .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
-            .item(i->i.properties(p->p.component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)))
+            .item(i -> i.properties(p -> p.component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)))
             .register();
 
     public static final BlockEntry<SolarStorageBoxBlock> SOLAR_STORAGE_BOX_III = REGISTRY
@@ -174,7 +174,7 @@ public class SolarBlockRegistration {
             .properties(p -> p.strength(4.0F, 8.0F).sound(SoundType.METAL).lightLevel((_) -> 15).requiresCorrectToolForDrops())
             .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
             .defaultItemTab(TAB_SOLAR_GRIMOIRE.getKey())
-            .item(i->i.properties(p->p.component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)))
+            .item(i -> i.properties(p -> p.component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)))
             .register();
 
     public static final BlockEntityTypeEntry<SolarStorageBoxBlockEntity> BLOCK_ENTITY_SOLAR_STORAGE_BOX = REGISTRY.blockEntity(REGISTRY, "solar_storage_box",

@@ -1,4 +1,4 @@
-// 26.1.2	2026-06-22T23:57:53.8998167	RegistryCore Provider for solar_grimoire [, Loot Tables, Advancements, Datapack Registries, Tags (enchantments), Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Model Definitions - solar_grimoire, Lang (Languages: en_us for mod: solar_grimoire), solar_grimoire, Lang (Languages: en_ud for mod: solar_grimoire), Lang (Languages: zh_cn for mod: solar_grimoire), Lang (Languages: zh_tw for mod: solar_grimoire), Lang (Languages: ja_jp for mod: solar_grimoire), Lang (Languages: ru_ru for mod: solar_grimoire), Lang (Languages: fr_fr for mod: solar_grimoire), Lang (Languages: de_de for mod: solar_grimoire), Lang (Languages: es_es for mod: solar_grimoire), Lang (Languages: pt_pt for mod: solar_grimoire), Lang (Languages: it_it for mod: solar_grimoire), Lang (Languages: ko_kr for mod: solar_grimoire)]
+// 26.1.2	2026-06-23T12:08:51.9926896	RegistryCore Provider for solar_grimoire [, Loot Tables, Advancements, Datapack Registries, Tags (enchantments), Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Model Definitions - solar_grimoire, Lang (Languages: en_us for mod: solar_grimoire), solar_grimoire, Lang (Languages: en_ud for mod: solar_grimoire), Lang (Languages: zh_cn for mod: solar_grimoire), Lang (Languages: zh_tw for mod: solar_grimoire), Lang (Languages: ja_jp for mod: solar_grimoire), Lang (Languages: ru_ru for mod: solar_grimoire), Lang (Languages: fr_fr for mod: solar_grimoire), Lang (Languages: de_de for mod: solar_grimoire), Lang (Languages: es_es for mod: solar_grimoire), Lang (Languages: pt_pt for mod: solar_grimoire), Lang (Languages: it_it for mod: solar_grimoire), Lang (Languages: ko_kr for mod: solar_grimoire)]
 368d21ffad5e485fbcb82c45ec3015e6afc8d240 assets/solar_grimoire/blockstates/copper_coin_ore.json
 be83ccaa7b81d46960dee88a9e5f7aec0ea2536f assets/solar_grimoire/blockstates/solar_accumulator_i.json
 42c39a57f28030d02b67d7b5d9bbd7bcab3fd3b6 assets/solar_grimoire/blockstates/solar_accumulator_ii.json
@@ -44,8 +44,8 @@ caa17716955cd7540c9d3a358f3c600b41bacdc3 assets/solar_grimoire/items/solar_ore_d
 ac97a203775d484c25e52bc98200216e4e19b352 assets/solar_grimoire/items/solar_wand_i.json
 23d2c69b0ba88034c65171d8919163afa205107f assets/solar_grimoire/items/solar_wand_ii.json
 dd533f69e7cf71ad67f082baf74b45a452db6466 assets/solar_grimoire/items/solar_wand_iii.json
-c31dccf5081626319896fb15228158fabd7df6e4 assets/solar_grimoire/lang/en_us.json
-d8e60df26797cdfe1e8f6ca2a94a17e1f76306e6 assets/solar_grimoire/lang/zh_cn.json
+ab5d70fdcf8405f77f7af2d0261c045727d10235 assets/solar_grimoire/lang/en_us.json
+1c2515138f43759cf3f6952a48622d706a8599af assets/solar_grimoire/lang/zh_cn.json
 8108c1198984e6b817136781745b2bd107827d7e assets/solar_grimoire/models/block/copper_coin_ore.json
 54676adef3b23cd757d874bf5c2f0e0480ec3ef9 assets/solar_grimoire/models/block/solar_accumulator_i.json
 7b2a49df53089c1f3522b94a865a9a238753f173 assets/solar_grimoire/models/block/solar_accumulator_ii.json
@@ -81,7 +81,7 @@ a1c34cb54b45cbd15b24827e5647528c3bd4fc60 assets/solar_grimoire/models/item/solar
 518b46ada635843c1e0afffe4e18d2957647c978 assets/solar_grimoire/models/item/solar_wand_i.json
 c67064d1cc4e51a772da5ac150c63d6ebf0d1fbb assets/solar_grimoire/models/item/solar_wand_ii.json
 4cc9f408b3d17d755ca5ff0e69c80b1108675476 assets/solar_grimoire/models/item/solar_wand_iii.json
-193e0f3e881e400200a0b975d1148421dc4ac6e0 data/minecraft/tags/block/mineable/pickaxe.json
+d990a9370e0d69988580c879ec8bc497af06cee0 data/minecraft/tags/block/mineable/pickaxe.json
 8e32768d663b1f4b68a7f1d5ec45e93cfb9d9446 data/solar_grimoire/advancement/recipes/misc/copper_coin.json
 7c97a38e7f50fa0e0ac1993629c43d9828a33430 data/solar_grimoire/advancement/recipes/misc/copper_coin_from_copper_coin_ore.json
 34d7b0a1df07fdb904a29b95224ee2fa66af28aa data/solar_grimoire/advancement/recipes/misc/copper_coin_from_diamond_and_iron.json
@@ -116,5 +116,5 @@ f69d9d98b75e7b73237d70ad7d145994804535cb data/solar_grimoire/recipe/gold_ingot_f
 331dd093dc3b447b3686a05bae10141fadda2933 data/solar_grimoire/recipe/iron_ingot.json
 f636aaafa12295a9efc840d996d5ed06b3909ff7 data/solar_grimoire/tags/block/coin_ore.json
 ca2d694eeb777587b3873a2e8f9a3cd748e2c3db data/solar_grimoire/tags/block/ore_diffusible.json
-06bcba125a7b1340196461fd3ce3e5f6b21eaadf data/solar_grimoire/tags/item/coin.json
+c15941c18e5e48a9a1de337ae2133ab668932f2e data/solar_grimoire/tags/item/coin.json
 f636aaafa12295a9efc840d996d5ed06b3909ff7 data/solar_grimoire/tags/item/coin_ore.json

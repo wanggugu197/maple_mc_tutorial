@@ -123,6 +123,7 @@ public abstract class AbstractSolarBlockEntity extends DirectionBlockEntity
 
     @Override
     public boolean canCharge() {
+        if (!(level instanceof ServerLevel)) return false;
         if (maxEnergy <= 0 || energy >= maxEnergy) return false;
         if (15 - level.getSkyDarken() < SKY_BRIGHTNESS_THRESHOLD) return false;
         if (!level.canSeeSky(worldPosition.above())) return false;

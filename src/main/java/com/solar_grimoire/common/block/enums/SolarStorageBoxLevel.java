@@ -6,9 +6,9 @@ import lombok.Getter;
 
 public enum SolarStorageBoxLevel implements ISolarLevel {
 
-    I(50000, 1, 16 * 4),
-    II(300000, 3, 16 * 8),
-    III(10000000, 5, 16 * 12);
+    I(20000, 1, 16 * 4),
+    II(100000, 3, 16 * 8),
+    III(800000, 5, 16 * 12);
 
     @Getter
     private final long maxEnergy;
